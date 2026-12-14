@@ -86,7 +86,7 @@ def figures(events):
         count = len(group)
         # Show zero counts as well. Percentages are relative to the filtered total.
         bars.add_trace(go.Bar(
-            x=[count], y=[band], orientation="h", name=band, showlegend=False,
+            x=[count], y=[band], orientation="h", name=band, showlegend=True,
             marker_color=COLORS[band], text=[f"{count:,}"], textposition="outside",
             cliponaxis=False, customdata=[[BAND_LABELS[band], count / len(events)]],
             hovertemplate="%{y} · %{customdata[0]}<br>%{x:,} events · %{customdata[1]:.1%} of selection<extra></extra>",
