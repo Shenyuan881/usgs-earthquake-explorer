@@ -1,0 +1,5 @@
+*.geojson -text
+*.db binary
+*.png binary
+*.pdf binary
+*.pptx binary
